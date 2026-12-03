@@ -35,7 +35,7 @@ jobs:
       run: docker build -t ghcr.io/byronmoreno/myapp:1.0.0 .
     # 5. Login a github - se debe tener lista la variable o secret GHCR_PATH 
     - name: Login a GHCR
-      run: echo "${{ secrets.GHCR_PATH }}" | docker login ghcr.io -u ${{ github.actor }} --passowrd-stdin
+      run: echo "${{ secrets.GHCR_PATH }}" | docker login ghcr.io -u ${{ github.actor }} --password-stdin
     
     # 6. Subir la imagen a GHCR
     - name: Subir la imagen a GHCR
